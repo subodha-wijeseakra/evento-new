@@ -121,14 +121,3 @@ Independent Study Project – UWU
 🔗 GitHub: https://github.com/subodha-wijeseakra
 
 ⭐ If you find this project useful, please give it a star on GitHub!
-
-
----
-
-If you want next:
-- 📸 **Screenshots section**
-- 🧾 **Database schema**
-- 🧠 **Professional internship-style README**
-- 🌐 **Live demo section**
-
-Just say the word 👌
